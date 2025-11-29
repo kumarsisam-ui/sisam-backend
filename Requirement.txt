@@ -1,8 +1,8 @@
 fastapi
-uvicorn
-SQLAlchemy
-pydantic
-python-multipart
-passlib[bcrypt]
-python-jose
+uvicorn[standard]
+sqlalchemy
 psycopg2-binary
+python-multipart
+pydantic
+passlib[bcrypt]
+python-jose[cryptography]
