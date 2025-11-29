@@ -1,0 +1,17 @@
+# Virtual environment
+sisam-env/
+
+# Local database
+sisam.db
+
+# Env variables
+.env
+sisam2.env
+
+# User uploads (Render/S3 will handle later)
+uploads/
+
+# Cache + IDE files
+__pycache__/
+*.pyc
+.vscode/
